@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-cyan: #00ff87;
+  --color-brand-gold: #f9bd15;
+  --color-brand-indigo: #00ff87;
+  
+  --color-obsidian-bg: #141b24;
+  --color-obsidian-card: #1c2634;
+  --color-obsidian-border: rgba(0, 255, 135, 0.15);
+}
+
+@layer utilities {
+  /* Ultra-premium glassmorphic panels */
+  .glass-panel {
+    background: rgba(28, 38, 52, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 255, 135, 0.10);
+  }
+
+  .glass-panel-hover {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .glass-panel-hover:hover {
+    background: rgba(28, 38, 52, 0.95);
+    border-color: rgba(0, 255, 135, 0.25);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 255, 135, 0.08);
+  }
+
+  /* Fine luxury gold/green border glows matching attached image */
+  .gold-glow {
+    box-shadow: 0 0 35px rgba(249, 189, 21, 0.12);
+  }
+  .cyan-glow {
+    box-shadow: 0 0 35px rgba(0, 255, 135, 0.12);
+  }
+
+  /* Cyber/Esports Slanted Cut buttons exactly like the attached image */
+  .cyber-cut {
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  }
+
+  /* Elegant background decorative graphics */
+  .studio-ambient-1 {
+    background: radial-gradient(circle at 30% 20%, rgba(0, 255, 135, 0.12) 0%, transparent 60%);
+  }
+  .studio-ambient-2 {
+    background: radial-gradient(circle at 80% 80%, rgba(249, 189, 21, 0.08) 0%, transparent 60%);
+  }
+  .studio-ambient-3 {
+    background: radial-gradient(circle at 50% 50%, rgba(0, 255, 135, 0.06) 0%, transparent 70%);
+  }
+
+  /* Premium floating navbar glass */
+  .nav-glass-home {
+    background: linear-gradient(
+      135deg,
+      rgba(20, 27, 36, 0.45) 0%,
+      rgba(20, 27, 36, 0.25) 100%
+    );
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow:
+      0 8px 32px rgba(0, 0, 0, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-glass-scrolled {
+    background: rgba(20, 27, 36, 0.82);
+    backdrop-filter: blur(20px) saturate(150%);
+    -webkit-backdrop-filter: blur(20px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Base resets & scroll adjustments with the exact brand colors */
+body {
+  background-color: #141b24;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  letter-spacing: -0.01em;
+}
+
+/* Premium micro scrollbar in green */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #141b24;
+}
+::-webkit-scrollbar-thumb {
+  background: #232f3f;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff87;
+}
+
+/* Custom text adjustments */
+.font-display-premium {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+/* Refined interactive underlines */
+.hover-underline-animation {
+  position: relative;
+}
+.hover-underline-animation::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #00ff87;
+  transform-origin: bottom right;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-underline-animation:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}

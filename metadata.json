@@ -1,0 +1,6 @@
+{
+  "name": "Vervia",
+  "description": "Discover Innovation in VR Design. Vervia offers cutting-edge tailoring for virtual spaces, bespoke custom solutions, and interactive designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
