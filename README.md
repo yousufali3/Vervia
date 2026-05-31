@@ -2,6 +2,8 @@
 
 **Discover innovation in VR design.** Vervia is a modern portfolio and marketing site for an immersive design studio specializing in virtual spaces, custom simulators, and interactive WebXR experiences.
 
+Public repository: [github.com/yousufali3/Vervia](https://github.com/yousufali3/Vervia)
+
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
@@ -114,7 +116,7 @@ npm run build
 
 ## License
 
-This project is private unless a license file is added.
+This repository is **public** on GitHub. Source code is available for viewing and forking. Add a `LICENSE` file (e.g. MIT) if you want to define reuse terms explicitly.
 
 ---
 
